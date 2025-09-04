@@ -1,0 +1,28 @@
+# Spring Boot Application Configuration
+spring:
+  application:
+    name: course-search-api
+  
+  # Jackson configuration for JSON handling
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+
+# Server configuration
+server:
+  port: 8080
+
+# Elasticsearch configuration
+elasticsearch:
+  host: localhost
+  port: 9200
+
+# Logging configuration
+logging:
+  level:
+    com.example.coursesearchapi: INFO
+    org.springframework.data.elasticsearch: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
